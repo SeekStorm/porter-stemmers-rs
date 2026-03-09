@@ -1,0 +1,13 @@
+[package]
+name = "porter_stemmers_rs"
+version = "1.3.0"
+authors = ["Wolf Garbe <wolf.garbe@seekstorm.com>"]
+description = "A rust implementation of some popular snowball stemming algorithms"
+repository = "https://github.com/SeekStorm/porter-stemmers-rs"
+readme = "README.md"
+keywords = ["porter", "stemming", "information", "retrieval", "language"]
+license = "MIT"
+
+[dependencies]
+serde = "^1.0"
+serde_derive = "^1.0"
