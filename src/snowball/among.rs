@@ -1,4 +1,4 @@
-use snowball::SnowballEnv;
+use crate::snowball::SnowballEnv;
 
 pub struct Among<T: 'static>(
     pub &'static str,

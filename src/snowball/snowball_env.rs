@@ -1,4 +1,4 @@
-use snowball::Among;
+use crate::snowball::Among;
 use std::borrow::Cow;
 
 #[derive(Debug, Clone)]

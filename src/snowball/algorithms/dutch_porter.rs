@@ -5,8 +5,8 @@
 #![allow(unused_mut)]
 #![allow(unused_parens)]
 #![allow(unused_variables)]
-use snowball::Among;
-use snowball::SnowballEnv;
+use crate::snowball::Among;
+use crate::snowball::SnowballEnv;
 
 #[derive(Clone)]
 struct Context {
